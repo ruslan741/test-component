@@ -1,0 +1,13 @@
+{
+  "sections": [
+    {
+      "id": 1,
+      "categoryName": "LSA_Зал Звук",
+      "checkboxes": [
+        { "id": 1, "label": "LSA 1", "checked": false },
+        { "id": 2, "label": "LSA 2", "checked": true },
+        { "id": 3, "label": "LSA 3", "checked": false }
+      ]
+    }
+  ]
+}
